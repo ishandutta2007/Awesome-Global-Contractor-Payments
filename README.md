@@ -185,4 +185,14 @@ Star the repo if you find it useful!
 
 
 
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Contractor-Payments&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Contractor-Payments&type=date&legend=top-left)
+
+## Support
+
+Thank you for exploring **Awesome Global Contractor Payments**! If you find this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your network.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
 ## Disclaimer
