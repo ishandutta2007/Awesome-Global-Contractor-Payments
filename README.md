@@ -1,46 +1,42 @@
-# Awesome-Global-Contractor-Payments
+![Awesome Global Contractor Payments Banner](assets/banner.svg)
 
-## Top Global Contractor Payments Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Contractor-Payments/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Contractor-Payments/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Global-Contractor-Payments?style=flat-square" alt="Last Commit"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome Global Contractor Payments
 
+## 🚀 Top Global Contractor Payments Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cross-Border Disbursements, Multi-Currency FX Settlement, Mass Payout Orchestration & Tax-Compliant Contractor Billing*  
-
+**Curated List of Global Contractor Payment SaaS Platforms & Open-Source Payout Infrastructure**  
+*Focused on Cross-Border Disbursements, Multi-Currency FX Settlement, Mass Payout Orchestration, EOR/CoR & Tax-Compliant Contractor Billing*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Global Contractor Payments**. These tools enable companies to pay international freelancers and independent contractors in 150+ local currencies via SWIFT, SEPA, ACH, UPI, PIX, and digital wallets, while automating FX conversions, batch payouts, invoicing, and cross-border tax reporting (W-8BEN, 1099-NEC).
 
+**SaaS Leaders** include Rippling, Deel, Wise Business, Gusto Global Contractor Payments, Papaya Global, Remote, Velocity Global (Pebl), Oyster, Multiplier, and Plane.  
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Global Contractor Payments**. These tools enable companies to pay international freelancers and independent contractors in 150+ local currencies via SWIFT, SEPA, ACH, UPI, PIX, and digital wallets, while automating FX conversions, batch payouts, invoicing, and cross-border tax reporting.
+**Open-Source Emphasis**: Heavily expanded with active projects for self-hosted payment orchestration, cross-border clearing switches, multi-currency double-entry payout ledgers, ERP/accounting, and automated contractor invoicing/disbursement engines — ideal for fintech engineers, global payroll builders, marketplaces, and finance teams seeking sovereign, vendor-lock-in-free payout infrastructure.
 
+🤝 Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
-**Examples** include Gusto Global Contractor Payments, Deel, Remote, Oyster, Papaya Global, Multiplier, Velocity Global, Plane, Rippling, and Wise Business (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The broader cross-border B2B payments market processes **$31T–$50T** in annual flow value, while specialized cross-border payout and fintech provider revenues are estimated at **$187B–$238B** (~7% CAGR), propelled by distributed workforces and high-frequency international contractor disbursements.
+- **Market Structure (Hybrid — Fragmented Edge, Consolidating Platform Layer):** The sector remains **structurally fragmented** at the local clearing and compliance layer (diverse rails like PIX, UPI, SEPA, and country-specific tax/labor laws), yet is **rapidly concentrating** at the platform layer through M&A and unified EOR/mass-payout stacks.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted payment orchestration, cross-border clearing switches, multi-currency double-entry payout ledgers, and automated contractor invoicing/disbursement engines — ideal for fintech engineers, global payroll builders, marketplaces, and finance teams seeking sovereign, vendor-lock-in-free payout infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS / Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,79 +53,49 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-
-
-- **[Hyperswitch (Juspay)](https://github.com)**  
-
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   High-performance open-source Rust payment switch and orchestration engine routing cross-border transactions and payouts across 130+ global payment processors and local rails.
 
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Comprehensive open-source ERP and accounting suite featuring multi-currency supplier/contractor invoicing, automated payment entries, tax rules, and global payroll workflows.
 
-
-- **[Mojaloop](https://github.com)**  
-
-  Open-source real-time clearing and settlement switch engineered by the Mojaloop Foundation to connect banks, mobile money operators, and payment providers for instant cross-border transfers.
-
-
-
-- **[Interledger / Rafiki](https://github.com)**  
-
-  Open-source implementation of the Interledger Protocol (ILP) and Open Payments API enabling seamless cross-currency micro-payouts and interoperable wallet settlements.
-
-
-
-- **[Apache Fineract](https://github.com)**  
-
-  Enterprise-grade open-source core banking and financial ledger engine supporting multi-currency contractor wallets, FX rate tables, and batch disbursement processing.
-
-
-
-- **[Blnk (Blnk Finance)](https://github.com)**  
-
-  Developer-first open-source financial ledger built to track multi-currency balances, escrow holds, cross-border FX conversions, and automated contractor payout reconciliations.
-
-
-
-- **[Formance Ledger](https://github.com)**  
-
-  Programmable open-source double-entry ledger and money-movement workflow engine built for orchestrating complex multi-party marketplace and global contractor payouts.
-
-
-
-- **[Midaz (Lerian Studio)](https://github.com)**  
-
-  Cloud-native, open-source multi-currency core ledger designed for high-volume cross-border payment platforms, digital wallets, and disbursement operations.
-
-
-
-- **[TigerBeetle](https://github.com)**  
-
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical distributed financial accounting database built in Zig to process millions of concurrent multi-currency debit/credit payout transfers with strict durability.
 
-
-
-- **[Kill Bill](https://github.com)**  
-
-  Open-source subscription billing and payment orchestration platform supporting multi-currency invoicing, automated payout schedules, and custom payment gateway plugins.
-
-
-
-- **[Invoice Ninja](https://github.com)**  
-
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Feature-rich open-source invoicing and vendor payout platform integrating 50+ global payment gateways, multi-currency conversion, and milestone approval workflows.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software for small businesses and freelancers, supporting multi-currency vendor bills, expense tracking, and contractor payments.
 
-
-- **[Crater](https://github.com)**  
-
+- **[Crater](https://github.com/crater-invoice-inc/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
   Self-hosted open-source web and mobile invoicing application enabling international contractors to submit multi-currency invoices, track expenses, and receive payments.
 
-
-
-- **[BTCPay Server](https://github.com)**  
-
+- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   Self-hosted, open-source cryptocurrency and Lightning Network payment processor widely used for borderless, zero-fee international contractor payouts and pull-payment links.
+
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payment orchestration platform supporting multi-currency invoicing, automated payout schedules, and custom payment gateway plugins.
+
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+  Enterprise-grade open-source core banking and financial ledger engine supporting multi-currency contractor wallets, FX rate tables, and batch disbursement processing.
+
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Programmable open-source double-entry ledger and money-movement workflow engine built for orchestrating complex multi-party marketplace and global contractor payouts.
+
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+  Simple, open-source PHP invoicing and billing application designed for freelancers and small teams to manage multi-currency quotes, invoices, and payment gateways.
+
+- **[Blnk (Blnk Finance)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+  Developer-first open-source financial ledger built to track multi-currency balances, escrow holds, cross-border FX conversions, and automated contractor payout reconciliations.
+
+- **[Interledger / Rafiki](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+  Open-source implementation of the Interledger Protocol (ILP) and Open Payments API enabling seamless cross-currency micro-payouts and interoperable wallet settlements.
+
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+  Open-source real-time clearing and settlement switch engineered by the Mojaloop Foundation to connect banks, mobile money operators, and payment providers for instant cross-border transfers.
 
 
 

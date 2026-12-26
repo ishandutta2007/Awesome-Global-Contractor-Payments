@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Global Contractor Payments Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1a" />
+      <stop offset="50%" stop-color="#111a33" />
+      <stop offset="100%" stop-color="#0d1326" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Animated Orbs (Background) -->
+  <circle cx="200" cy="80" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="240" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="620" cy="280" r="150" fill="url(#orb3)">
+    <animate attributeName="r" values="150;180;150" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Cross-Border Payment Flow Lines (Background) -->
+  <path d="M 0 260 Q 300 200 600 250 T 1200 220" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 70 Q 400 120 800 60 T 1200 95" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.22" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3.2s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Pulsing Currency / Rail Nodes (Background) -->
+  <g opacity="0.55">
+    <circle cx="140" cy="242" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="232" r="4" fill="#34d399">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="82" r="3.5" fill="#818cf8">
+      <animate attributeName="r" values="3.5;6;3.5" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Layer: Title, Subtitle & Pills (Always on top, never occluded) -->
+  <g>
+    <!-- Top Pill -->
+    <rect x="415" y="54" width="370" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+    <text x="600" y="74" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7dd3fc" text-anchor="middle" letter-spacing="1.2">
+      CROSS-BORDER PAYOUTS • FX • COMPLIANCE
+    </text>
+
+    <!-- Main Title -->
+    <text x="600" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">
+      Awesome Global Contractor Payments
+    </text>
+
+    <!-- Accent Underline -->
+    <rect x="480" y="168" width="240" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Subtitle -->
+    <text x="600" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+      Curated SaaS Platforms &amp; Open-Source Payout Infrastructure
+    </text>
+  </g>
+</svg>
