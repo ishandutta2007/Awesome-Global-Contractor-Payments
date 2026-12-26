@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto Global Contractor Payments](https://gusto.com)**  
-
-  Streamlined international contractor payment platform supporting direct local-currency payouts across 120+ countries with automated FX conversion and unified U.S./global dashboards.
-
-
-
-- **[Deel](https://deel.com)**  
-
-  Global contractor payment and compliance powerhouse offering 15+ flexible payout rails (bank transfer, Wise, Payoneer, Revolut, Coinbase, Deel Card) across 150+ countries.
-
-
-
-- **[Remote](https://remote.com)**  
-
-  Cross-border workforce and contractor payment platform enabling consolidated multi-currency invoice approvals and zero-hidden-fee local currency disbursements worldwide.
-
-
-
-- **[Oyster](https://oysterhr.com)**  
-
-  Global employment and contractor payout platform automating recurring monthly invoices, multi-currency settlements, and local tax compliance across 180+ countries.
-
-
-
-- **[Papaya Global](https://papayaglobal.com)**  
-
-  Enterprise cross-border workforce payments suite backed by licensed payment rails, automated KYC/AML validation, and same-day global contractor disbursements.
-
-
-
-- **[Multiplier](https://usemultiplier.com)**  
-
-  Global employment and freelancer payment platform delivering instant multi-currency payouts in 120+ currencies alongside localized contracts and tax invoicing.
-
-
-
-- **[Velocity Global (Pebl)](https://velocityglobal.com)**  
-
-  Global workforce management and cross-border contractor payment solution handling compliant international payouts, tax documentation, and multi-entity billing.
-
-
-
-- **[Plane](https://plane.com)**  
-
-  Modern global payroll and contractor payments platform featuring zero-FX-markup international transfers across 240+ countries and territories.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified HR and global payment platform executing automated local-currency contractor disbursements across 185+ countries tied directly to approval workflows.
-
-
-
-- **[Wise Business](https://wise.com)**  
-
-  International business banking and batch payout platform providing real mid-market exchange rates, multi-currency balances, and API-driven mass contractor payments.
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Rippling](https://rippling.com)** | Unified HR and global payment platform executing automated local-currency contractor disbursements across 185+ countries tied directly to approval workflows. | $8/user/month (base Unity platform) + $2–$15+/user/month per add-on | No self-serve free trial; eligible US venture-backed startups can get up to 6 months free via Startup Program; guided demo only otherwise | ~$15B–$21B valuation (>$1B ARR) |
+| **[Deel](https://deel.com)** | Global contractor payment and compliance powerhouse offering 15+ flexible payout rails (bank transfer, Wise, Payoneer, Revolut, Coinbase, Deel Card) across 150+ countries. | $49/active contractor/month (Contractor Management); $325/hire/month (CoR) | Permanently free Deel HRIS for up to 200 users; no free trial for paid Contractor/EOR tiers (sales demo required) | ~$12B valuation (>$500M ARR) |
+| **[Wise Business](https://wise.com)** | International business banking and batch payout platform providing real mid-market exchange rates, multi-currency balances, and API-driven mass contractor payments. | $0/month platform fee; ~0.2%–0.43% per currency conversion | Free forever account opening (most regions), holding 40+ currencies, and local receiving details; $6.11 USD / £2.16 GBP / €2.39 EUR per incoming SWIFT wire | ~$12B (£8.9B) market cap (~$2.7B–$2.9B LTM revenue) |
+| **[Gusto Global Contractor Payments](https://gusto.com)** | Streamlined international contractor payment platform supporting direct local-currency payouts across 120+ countries with automated FX conversion and unified U.S./global dashboards. | $35/month + $6/contractor/month (Contractor Only); $0/month per-contractor fee for international add-on (per-payment FX fee) | Free account setup with no long-term contracts; no standard free trial for core payroll (limited promotional trials on select add-ons) | ~$9.3B–$9.5B valuation (>$1B LTM revenue) |
+| **[Papaya Global](https://papayaglobal.com)** | Enterprise cross-border workforce payments suite backed by licensed payment rails, automated KYC/AML validation, and same-day global contractor disbursements. | $5/contractor/month (Contractor Management); $199/contractor/month (CoR) | No free tier or free trial; live product demo and custom quote required | ~$3.7B valuation (~$100M–$200M annual revenue) |
+| **[Remote](https://remote.com)** | Cross-border workforce and contractor payment platform enabling consolidated multi-currency invoice approvals and zero-hidden-fee local currency disbursements worldwide. | $29/contractor/month (Contractor Management); $99/contractor/month (Plus) | 30-day free trial for Contractor Management (full access upon inviting first contractor) | ~$3.0B valuation (>$300M ARR) |
+| **[Velocity Global (Pebl)](https://velocityglobal.com)** | Global workforce management and cross-border contractor payment solution handling compliant international payouts, tax documentation, and multi-entity billing. | ~$60/contractor/month (AOR); $399/employee/month (EOR) | No free trial or free tier; scheduled product demo and cost calculator via sales | >$1B valuation (~$200M revenue run rate) |
+| **[Oyster](https://oysterhr.com)** | Global employment and contractor payout platform automating recurring monthly invoices, multi-currency settlements, and local tax compliance across 180+ countries. | $29/contractor/month (Global Contractor); $699/employee/month (EOR) | 30-day free trial for Global Contractor management | ~$1.2B valuation ($291M total funding) |
+| **[Multiplier](https://usemultiplier.com)** | Global employment and freelancer payment platform delivering instant multi-currency payouts in 120+ currencies alongside localized contracts and tax invoicing. | $40/contractor/month (billed annually); $400/contractor/month (CoR) | No free tier or free trial; product demo via sales required | >$100M ARR ($77.2M total funding) |
+| **[Plane](https://plane.com)** | Modern global payroll and contractor payments platform featuring zero-FX-markup international transfers across 240+ countries and territories. | $39/contractor/month; $19/employee/month (US); $499/employee/month (EOR) | Free forever HRIS platform ($0/month per person) for directory, onboarding, and time tracking; no time-bound free trial on paid modules | ~$11.9M estimated ARR (YC W17) |
 
 
 
